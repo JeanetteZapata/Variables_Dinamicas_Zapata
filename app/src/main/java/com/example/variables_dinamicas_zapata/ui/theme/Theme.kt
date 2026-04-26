@@ -11,14 +11,14 @@ import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.platform.LocalContext
 
-// IA generated: Updated DarkColorScheme to use orange tones
+// IA generated: Reverted DarkColorScheme to use orange tones as per user preference
 private val DarkColorScheme = darkColorScheme(
     primary = Orange80,
     secondary = OrangeGrey80,
     tertiary = DeepOrange80
 )
 
-// IA generated: Updated LightColorScheme to use orange tones
+// IA generated: Reverted LightColorScheme to use orange tones as per user preference
 private val LightColorScheme = lightColorScheme(
     primary = Orange40,
     secondary = OrangeGrey40,
