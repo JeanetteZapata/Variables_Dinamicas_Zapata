@@ -1,0 +1,15 @@
+[2025-03-05 10:00:00]
+Description: Inicialización y aplicación de guías de desarrollo.
+Prompt: Lee y aplica el contenido del archivo guidelines
+
+[2025-03-05 10:00:05]
+Description: Implementación de variables dinámicas en calculadora de propinas.
+Prompt: Quiero que modifiques mi proyecto actual de calculadora de propinas en Jetpack Compose para implementar correctamente variables dinámicas usando remember y mutableStateOf, siguiendo estas instrucciones estrictas: NO cambies la estructura general del proyecto... (ver Instrucciones_Var.txt para el prompt completo)
+
+[2025-03-05 10:05:00]
+Description: Aplicación de instrucciones específicas de Instrucciones_Var.txt.
+Prompt: lee el archivo de Instrucciones_Var.txt y aplicalo
+
+[2025-03-05 10:10:00]
+Description: Cambio de tema de colores a gama naranja.
+Prompt: Cambia los colores del proyecto a que todo sea de gama naranja
